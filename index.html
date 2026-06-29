@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operion.pro – előnézetek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#E8590C; --orange-600:#cf4f0a; --orange-50:#fdf2ec;
+    --ink:#1f2430; --body:#5b6470; --bg:#f7f5f2; --card:#fff; --line:#ececec;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:Inter,Arial,sans-serif;color:var(--body)}
+  .wrap{max-width:780px;margin:0 auto;padding:56px 20px}
+  .brand{display:flex;align-items:center;gap:10px;margin-bottom:40px}
+  .dot{width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;
+    font-family:Poppins;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
+  .brand b{font-family:Poppins;font-weight:700;color:var(--ink);font-size:20px}
+  h1{font-family:Poppins;font-weight:800;color:var(--ink);font-size:32px;line-height:1.2;margin:0 0 8px}
+  .lead{font-size:16px;margin:0 0 36px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:640px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;
+    text-decoration:none;color:inherit;transition:.15s;display:block}
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.07);border-color:#e0d9d2}
+  .tag{font-family:Poppins;font-weight:600;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--orange)}
+  .card h2{font-family:Poppins;font-weight:700;color:var(--ink);font-size:20px;margin:10px 0 8px}
+  .card p{margin:0 0 16px;font-size:14px;line-height:1.55}
+  .go{font-family:Poppins;font-weight:600;color:var(--orange);font-size:14px}
+  .note{margin-top:40px;font-size:13px;color:#9aa0a8;line-height:1.6}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><span class="dot">O</span><b>Operion.pro</b></div>
+    <h1>Előnézetek átnézésre</h1>
+    <p class="lead">Az alábbi két anyagot lehet átnézni: a kiküldendő levél és a hozzá tartozó kérdőív. Kattints rá bármelyikre.</p>
+    <div class="cards">
+      <a class="card" href="email.html">
+        <div class="tag">E-mail</div>
+        <h2>A kiküldendő levél</h2>
+        <p>Az igényfelmérő e-mail kinézete, Operion arculatban. Brevóba illeszthető HTML.</p>
+        <span class="go">Levél megnyitása &rarr;</span>
+      </a>
+      <a class="card" href="kerdoiv.html">
+        <div class="tag">Kérdőív</div>
+        <h2>Az igényfelmérő kérdőív</h2>
+        <p>A landing oldal a 15 kérdéssel, ahova a levélből átkattintanak. Önálló statikus oldal.</p>
+        <span class="go">Kérdőív megnyitása &rarr;</span>
+      </a>
+    </div>
+    <p class="note">Tipp: a levélben a „Könnyű / Közepes / Nagyon nehéz” gombok a kérdőív tetejére visznek, és a <code>?nehezseg=</code> paraméterrel előre kitöltik az első kérdést. Próbáld: <a href="kerdoiv.html?nehezseg=nagyon">kerdoiv.html?nehezseg=nagyon</a></p>
+  </div>
+</body>
+</html>
